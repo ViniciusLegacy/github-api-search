@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="content">
+        <div class="header">
+            <h1>Buscador de Usuários - GitHub</h1>
+            <p>Insira o username do usuário que você procura e clique em buscar:</p>
+        </div>
+        <div class="elements-box">
+            <label for="name-user">Buscar Usuário</label>
+            <div class="elements">
+                <input id="input-name-user" type="text" class="name-user">
+                <button id="submit-button" type="submit">Buscar</button>
+            </div>
+        </div>
+        <div id="user-content" class="data-user">
+            <img id="avatar" src="" alt="imagem avatar do usuário">
+            <div class="text-elements">
+                <p id="user-name"></p>
+                <span id="user-created-at"></span>
+            </div>
+            <div id="loading" class="overlay">
+                <div class="spinner"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
